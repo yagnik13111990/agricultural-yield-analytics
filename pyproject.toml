@@ -8,6 +8,16 @@ version = "1.0.0"
 description = "End-to-end crop-yield prediction and deployment portfolio project"
 requires-python = ">=3.11"
 
+dependencies = [
+    "pandas>=2.2,<3.0",
+    "numpy>=2.0,<3.0",
+    "scikit-learn>=1.5,<2.0",
+    "joblib>=1.4,<2.0",
+    "fastapi>=0.115,<1.0",
+    "uvicorn[standard]>=0.30,<1.0",
+    "httpx>=0.27,<1.0"
+]
+
 [project.scripts]
 crop-yield-train = "crop_yield.production:main"
 
