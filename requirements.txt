@@ -1,0 +1,24 @@
+
+# Data processing
+pandas>=2.2,<3.0
+numpy>=2.0,<3.0
+
+# Machine Learning
+scikit-learn>=1.5,<2.0
+joblib>=1.4,<2.0
+
+# Backend API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+httpx>=0.27,<1.0
+
+# Frontend and visualization
+streamlit>=1.38,<2.0
+plotly>=5.24,<7.0
+matplotlib>=3.9,<4.0
+seaborn>=0.13,<1.0
+
+# Development and testing
+jupyterlab>=4.2,<5.0
+pytest>=8.3,<9.0
+ruff>=0.6,<1.0

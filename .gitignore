@@ -1,0 +1,70 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+env/
+
+# ==========================================
+# SECRETS AND ENVIRONMENT VARIABLES
+# ==========================================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# TESTING AND CODE QUALITY
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# ==========================================
+# EDITORS AND OPERATING SYSTEMS
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# DATASETS
+# ==========================================
+data/raw/*
+data/interim/*
+
+# Keep processed dataset required by Data Exploration
+# data/processed/ must remain tracked
+
+# ==========================================
+# MODEL ARTIFACTS
+# ==========================================
+# Keep artifacts/ because the deployed app needs
+# the trained model, metadata, and test predictions.
+
+# ==========================================
+# GENERATED REPORTS
+# ==========================================
+reports/figures/*
+
+# ==========================================
+# DOCUMENTATION
+# ==========================================
+!data/README.md
