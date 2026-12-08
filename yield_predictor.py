@@ -83,7 +83,7 @@ hr {
 
 
 
-API_URL = os.getenv("API_URL", "https://crop-yield-intelligence-api.onrender.com")
+API_URL = os.getenv("API_URL", "https://agricultural-yield-analytics.vercel.app")
 
 st.set_page_config(
     page_title= "Crop Yield Intelligence",
